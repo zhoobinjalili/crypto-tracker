@@ -1,0 +1,22 @@
+.card {
+  transition: all 0.3s ease;
+  &:hover {
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.5);
+  }
+}
+
+.crypto-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  &:hover {
+    transform: translateY(-5px);
+  }
+  &__image {
+    border-radius: 50%;
+  }
+  &__positive .card {
+    border-color: #198754 !important;
+  }
+  &__negative .card {
+    border-color: #dc3545 !important;
+  }
+}

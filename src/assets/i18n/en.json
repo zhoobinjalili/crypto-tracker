@@ -1,0 +1,38 @@
+{
+  "header": {
+    "title": "Crypto Tracker",
+    "subtitle": "Real-time cryptocurrency prices and market data"
+  },
+  "errorHandler": {
+    "errorLoadingData": "Error Loading Data",
+    "retry": "Retry"
+  },
+  "loader": {
+    "loading": "Loading"
+  },
+  "search": {
+    "placeholder": "Search cryptocurrencies...",
+    "totalCount": "Total Cryptocurrencies"
+  },
+  "list": {
+    "noResults": "No cryptocurrencies found",
+    "adjustCriteria": "Try adjusting your search criteria"
+  },
+  "card": {
+    "marketCap": "Market Cap",
+    "volume": "Volume",
+    "updated": "Updated"
+  },
+  "details": {
+    "backToList": "Back to List",
+    "currentPrice": "Current Price",
+    "change24h": "24h Change",
+    "marketCap": "Market Cap",
+    "marketCapRank": "Market Cap Rank",
+    "additionalInfo": "Additional Information",
+    "high24h": "High 24h",
+    "low24h": "Low 24h",
+    "totalVolume": "Total Volume",
+    "lastUpdated": "Last Updated"
+  }
+}

@@ -1,0 +1,18 @@
+<header class="d-flex justify-content-between align-items-center flex-wrap text-center mb-5">
+  <section class="flex-grow-1">
+    <h1 class="display-4 fw-bold text-warning">
+      <i class="bi bi-currency-bitcoin"></i>
+      {{ 'header.title' | translate }}
+    </h1>
+    <p class="lead">{{ 'header.subtitle' | translate }}</p>
+  </section>
+  <select
+    class="form-select form-select-sm flex-shrink-0 w-auto"
+    [value]="currentLanguage()"
+    (change)="onLanguageChange($event)"
+  >
+    @for (language of availableLanguages; track language.code) {
+    <option [value]="language.code">{{ language.name }}</option>
+    }
+  </select>
+</header>

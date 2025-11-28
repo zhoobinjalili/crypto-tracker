@@ -1,0 +1,38 @@
+{
+  "header": {
+    "title": "Rastreador de Criptomonedas",
+    "subtitle": "Precios de criptomonedas y datos de mercado en tiempo real"
+  },
+  "errorHandler": {
+    "errorLoadingData": "Error al Cargar Datos",
+    "retry": "Reintentar"
+  },
+  "loader": {
+    "loading": "Cargando"
+  },
+  "search": {
+    "placeholder": "Buscar criptomonedas...",
+    "totalCount": "Total de Criptomonedas"
+  },
+  "list": {
+    "noResults": "No se encontraron criptomonedas",
+    "adjustCriteria": "Intenta ajustar tus criterios de búsqueda"
+  },
+  "card": {
+    "marketCap": "Cap. Mercado",
+    "volume": "Volumen",
+    "updated": "Actualizado"
+  },
+  "details": {
+    "backToList": "Volver a la Lista",
+    "currentPrice": "Precio Actual",
+    "change24h": "Cambio 24h",
+    "marketCap": "Capitalización de Mercado",
+    "marketCapRank": "Ranking Cap. Mercado",
+    "additionalInfo": "Información Adicional",
+    "high24h": "Máximo 24h",
+    "low24h": "Mínimo 24h",
+    "totalVolume": "Volumen Total",
+    "lastUpdated": "Última Actualización"
+  }
+}

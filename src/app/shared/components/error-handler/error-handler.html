@@ -1,0 +1,9 @@
+<div class="col-12">
+  <div class="alert alert-danger text-center">
+    <h4>{{ 'errorHandler.errorLoadingData' | translate }}</h4>
+    <p>{{ errorMessage() }}</p>
+    <button class="btn btn-warning" (click)="onRetry()">
+      {{ 'errorHandler.retry' | translate }}
+    </button>
+  </div>
+</div>

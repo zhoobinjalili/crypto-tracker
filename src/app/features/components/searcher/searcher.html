@@ -1,0 +1,21 @@
+<div class="row mb-4">
+  <div class="col-md-6">
+    <div class="input-group">
+      <span class="input-group-text border-warning">
+        <i class="bi bi-search"></i>
+      </span>
+      <input
+        type="text"
+        data-cy="search-input"
+        class="form-control border-warning"
+        placeholder="{{ 'search.placeholder' | translate }}"
+        (input)="onSearch($event)"
+      />
+    </div>
+  </div>
+  <div class="col-md-6 text-md-end mt-2 mt-md-0">
+    <div class="h5 text-warning">
+      {{ 'search.totalCount' | translate }}: {{ filteredCryptoCurrencies().length }}
+    </div>
+  </div>
+</div>

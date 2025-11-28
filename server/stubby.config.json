@@ -1,0 +1,16 @@
+[
+  {
+    "request": {
+      "url": "/api/v3/coins/markets",
+      "method": "GET"
+    },
+    "response": {
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Access-Control-Allow-Origin": "*"
+      },
+      "file": "./mocked-response.json"
+    }
+  }
+]

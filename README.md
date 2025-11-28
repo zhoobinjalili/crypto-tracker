@@ -1,59 +1,246 @@
-# CryptoTracker
+# 🪙 CryptoTracker - Modern Angular 20 Cryptocurrency Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.10.
+[![Angular](https://img.shields.io/badge/Angular-20.3-DD0031?style=flat&logo=angular)](https://angular.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat&logo=typescript)](https://www.typescriptlang.org/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=flat&logo=bootstrap)](https://getbootstrap.com/)
+[![Cypress](https://img.shields.io/badge/Cypress-14.5-17202C?style=flat&logo=cypress)](https://www.cypress.io/)
 
-## Development server
+A modern, responsive cryptocurrency tracking dashboard built with Angular 20, showcasing the latest features including signals, observables, and advanced state management patterns. This project demonstrates enterprise-level Angular development practices with comprehensive testing, internationalization, and multiple environment configurations.
 
-To start a local development server, run:
+## 🚀 Key Features
+
+- **📊 Real-time Cryptocurrency Data** - Live price tracking via CoinGecko API
+- **🎯 Signal-based Architecture** - Modern Angular 20 with WritableSignal, LinkedSignal, and ComputedSignal
+- **🌐 Multi-environment Support** - Production, Development, and Stubby mock configurations
+- **🧪 Complete Testing Suite** - 100% code coverage with Jasmine/Karma + Cypress E2E
+- **🌍 Internationalization** - English and Spanish language support
+- **📱 Responsive Design** - Mobile-first approach with Bootstrap 5
+- **🎨 Code Quality** - Prettier formatting and ESLint for consistent code style
+
+## 🛠 Tech Stack
+
+### Core Framework
+
+- **Angular 20.3** - Latest Angular with standalone components
+- **TypeScript 5.9** - Strict typing for enhanced developer experience
+- **RxJS 7.8** - Reactive programming with observables
+
+### State Management
+
+- **WritableSignal** - Mutable state management
+- **LinkedSignal** - Derived state relationships
+- **ComputedSignal** - Reactive computed values
+- **Observables** - Asynchronous data streams
+
+### UI & Styling
+
+- **Bootstrap 5.3** - Modern responsive CSS framework
+- **Angular i18n** - Internationalization with @ngx-translate/core
+- **Bootstrap Icons** - Comprehensive icon library
+
+### Testing & Quality
+
+- **Jasmine & Karma** - Unit testing with 100% code coverage
+- **Cypress 14.5** - End-to-end testing framework
+- **Stubby 5.1** - Mock API server for development
+- **ESLint** - Code linting and style enforcement
+- **Prettier** - Code formatting
+
+## 📋 Prerequisites
+
+- **Node.js** 20.19+ or 22.12+ or 24+
+- **npm** 8.0+
+- **Angular CLI** 20.3+
+
+## 🚀 Quick Start
+
+### 1. Clone the repository
 
 ```bash
-ng serve
+git clone https://github.com/zhoobinjalili/crypto-tracker.git
+cd crypto-tracker
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 2. Install dependencies
 
 ```bash
-ng generate component component-name
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### 3. Choose your development environment
+
+#### Development with Real API
 
 ```bash
-ng generate --help
+npm run start
 ```
 
-## Building
-
-To build the project run:
+#### Development with Mock Data
 
 ```bash
-ng build
+npm run stubby
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+#### Production Build
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+Navigate to `http://localhost:4200/` to view the application.
 
-For end-to-end (e2e) testing, run:
+## 🌍 Environment Configurations
+
+### Production Environment
+
+- **API**: Real CoinGecko API
+- **Optimization**: Full optimization enabled
+- **Usage**: `npm run build`
+
+### Development Environment
+
+- **API**: Real CoinGecko API
+- **Features**: Source maps, hot reload
+- **Usage**: `npm run start`
+
+### Stubby Environment
+
+- **API**: Mock server on localhost:1500
+- **Benefits**: No rate limits, consistent test data
+- **Usage**: `npm run stubby`
+
+## 🧪 Testing
+
+### Unit Tests (100% Coverage)
 
 ```bash
-ng e2e
+# Run unit tests
+npm run test
+
+# Run with coverage report
+npm run test --code-coverage
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### End-to-End Tests
 
-## Additional Resources
+```bash
+# Run Cypress tests
+npx cypress open
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+# Run headless E2E tests
+npx cypress run
+```
+
+### Testing Strategy
+
+- **Service Layer**: HTTP interceptors and mock data
+- **Component Layer**: Template and logic testing
+- **Integration**: Full user workflows with Cypress
+- **API Mocking**: Stubby server for reliable testing
+
+## 🌐 Internationalization
+
+The application supports multiple languages:
+
+- **English** (default) - `en`
+- **Spanish** - `es`
+
+Language files are located in `src/assets/i18n/`:
+
+- `en.json` - English translations
+- `es.json` - Spanish translations
+
+## 📁 Project Structure
+
+```
+src/
+├── app/
+│   ├── core/                 # Core services and models
+│   │   ├── models/          # TypeScript interfaces
+│   │   └── services/        # API and utility services
+│   ├── features/            # Feature modules
+│   │   ├── components/      # Feature components
+│   │   └── services/        # Feature-specific services
+│   ├── shared/              # Shared components and utilities
+│   │   ├── components/      # Reusable UI components
+│   │   └── models/          # Shared interfaces
+│   └── environments/        # Environment configurations
+├── assets/
+│   └── i18n/               # Translation files
+├── cypress/                # E2E tests
+│   ├── e2e/                # Test specifications
+│   ├── fixtures/           # Test data
+│   └── support/            # Cypress configuration
+└── server/                 # Stubby mock server
+    ├── stubby.config.json  # API endpoint configuration
+    └── mocked-response.json # Mock data responses
+```
+
+## 🔧 Available Scripts
+
+| Command          | Description                    |
+| ---------------- | ------------------------------ |
+| `npm start`      | Development server (default)   |
+| `npm run start`  | Development with real API      |
+| `npm run stubby` | Start both mock server and app |
+| `npm run build`  | Production build               |
+| `npm test`       | Run unit tests                 |
+| `npm run lint`   | Run ESLint                     |
+
+## 🎯 Signal-Based Architecture
+
+This project showcases modern Angular signal patterns:
+
+### WritableSignal
+
+```typescript
+public readonly cryptoData = signal<CryptoCurrency[]>([]);
+public readonly isLoading = signal<boolean>(false);
+```
+
+### ComputedSignal
+
+```typescript
+public readonly filteredCrypto = computed(() => {
+  const data = this.cryptoData();
+  const filter = this.searchFilter();
+  return data.filter(crypto => crypto.name.includes(filter));
+});
+```
+
+### LinkedSignal
+
+```typescript
+public readonly currentLanguage = linkedSignal(() =>
+  this.translateService.currentLang
+);
+```
+
+## 🤝 Contributing
+
+1. Fork the project
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add AmazingFeature'`)
+4. Push to branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 🏆 Portfolio Highlights
+
+This project demonstrates:
+
+- **Modern Angular Development** - Latest Angular 20 features and best practices
+- **Advanced State Management** - Signal-based architecture with reactive patterns
+- **Enterprise Testing** - Comprehensive testing strategy with 100% coverage
+- **Production Ready** - Multiple environments, CI/CD ready, performance optimized
+- **User Experience** - Responsive design, internationalization, accessibility
+- **Code Quality** - TypeScript strict mode, ESLint rules, Prettier formatting
+
+## 📞 Contact
+
+**Your Name** - [zhoobinjalili@gmail.com](mailto:zhoobinjalili@gmail.com)
+
+**Project Link** - [https://github.com/zhoobinjalili/crypto-tracker](https://github.com/zhoobinjalili/crypto-tracker)
+
+---
+
+⭐ **Star this repository if you found it helpful!**

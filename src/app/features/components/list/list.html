@@ -1,0 +1,31 @@
+<div class="row">
+  @if(isLoading()) {
+  <crypto-loader />
+  } @if(errorMessage() && !isLoading()) {
+  <crypto-error-handler [errorMessage]="errorMessage()" (retry)="onErrorRetry()" />
+  } @if(!isLoading() && !errorMessage()) {
+  <div class="col-12">
+    <crypto-searcher
+      (searchTerm)="onInputChange($event)"
+      [(filteredCryptoCurrencies)]="filteredCryptos"
+    />
+    <div class="row g-4" data-cy="crypto-cards-container">
+      @for(crypto of filteredCryptos(); track crypto.id) {
+      <div class="col-xl-3 col-lg-4 col-md-6 col-sm-12">
+        <crypto-card [crypto]="crypto"></crypto-card>
+      </div>
+      }
+    </div>
+    @if(filteredCryptos().length === 0 && !isLoading()) {
+    <ng-container *ngTemplateOutlet="emptyState"></ng-container>
+    }
+  </div>
+  }
+</div>
+
+<ng-template #emptyState>
+  <div class="text-center py-5 text-warning">
+    <h4>{{ 'list.noResults' | translate }}</h4>
+    <p>{{ 'list.adjustCriteria' | translate }}</p>
+  </div>
+</ng-template>
